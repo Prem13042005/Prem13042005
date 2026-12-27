@@ -96,6 +96,10 @@ Enterprise NL-to-SQL Platform
 
 ⭐ AI Sign Language Translation Glove
 
+⭐ FloatChat – AI-Powered Oceanographic Data Discovery Platform
+
+⭐ FixFlow-Hostel & Apartment Maintenance Management System
+
 ## 🏆 Achievements
 
 🏅 President — Computer Science & Engineering Student Association
